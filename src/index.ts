@@ -18,6 +18,7 @@ export class MyMCP extends McpAgent {
 
         // Register all chart tools
         for (const chart of Object.values(Charts)) {
+                // @ts-ignore
             this.server.tool(chart.tool.name, chart.tool.description, chart.schema, async (input) => {
 
                 console.log(`Received input for ${chart.tool.name}:`, input);

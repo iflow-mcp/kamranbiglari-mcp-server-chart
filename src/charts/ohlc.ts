@@ -1,5 +1,5 @@
 import { z } from "zod";
-import { zodToJsonSchema } from "../utils/index";
+import { zodToJsonSchema } from "../utils/index.js";
 
 // Define the schema for the bar chart
 // {

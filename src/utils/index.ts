@@ -1,1 +1,1 @@
-export { zodToJsonSchema } from "./schema";
+export { zodToJsonSchema } from "./schema.js";
